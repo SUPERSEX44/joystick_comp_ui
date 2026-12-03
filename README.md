@@ -3,6 +3,7 @@ Capa de compatibilidad para mandos en SA-MP.
 ## Descripción:
 Con este simple script hecho en LUA se puede responder a Textdraws y Dialogos en SA-MP mediante un mando/joystick.
 Utiliza xinput para detectar las teclas y sticks correspondientes.
+Con el Pad/Cruceta se puede navegar entre las opciones de díalogo y con A/X se acepta, con B/O se niega. En textdraws el mouse se puede mover con el stick izquierdo y seleccionar con A/X. En caso de ser mucha velocidad del cursor se puede mantener apretado RB/R1 para que ande más lento.
 ## Requisitos previos:
 [gInput](https://www.mixmods.com.br/2021/01/iii-vc-sa-ginput-melhor-suporte-para-controles/)
 [Moonloader](https://www.mixmods.com.br/2020/10/moonloader/)
